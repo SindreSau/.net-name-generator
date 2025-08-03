@@ -1,0 +1,22 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NameGenerator.API", "NameGenerator.API\NameGenerator.API.csproj", "{EF3B69C0-3EDB-403C-AAA8-4064C6EBF1FD}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NameGenerator.Domain", "NameGenerator.Domain\NameGenerator.Domain.csproj", "{6437B22A-B113-41B9-A238-E4443A3DBEEB}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{EF3B69C0-3EDB-403C-AAA8-4064C6EBF1FD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EF3B69C0-3EDB-403C-AAA8-4064C6EBF1FD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EF3B69C0-3EDB-403C-AAA8-4064C6EBF1FD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EF3B69C0-3EDB-403C-AAA8-4064C6EBF1FD}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6437B22A-B113-41B9-A238-E4443A3DBEEB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6437B22A-B113-41B9-A238-E4443A3DBEEB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6437B22A-B113-41B9-A238-E4443A3DBEEB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6437B22A-B113-41B9-A238-E4443A3DBEEB}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
